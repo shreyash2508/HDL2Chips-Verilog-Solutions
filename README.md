@@ -15,7 +15,7 @@ This repository contains my solutions to Verilog HDL problems from **https://hdl
 
 ## 🎯 Repository Goals
 
-- Improve Verilog HDL programming skills.
+- Improve Verilog programming skills.
 - Develop a strong understanding of digital circuit design.
 - Practice combinational and sequential logic implementation.
 - Build a solid foundation in RTL design.
