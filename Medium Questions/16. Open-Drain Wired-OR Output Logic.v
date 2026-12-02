@@ -12,7 +12,4 @@ module open_drain(
             out =1'bz;
         end
     end
-    
-    
-
 endmodule
